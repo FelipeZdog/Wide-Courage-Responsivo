@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+header {
+    margin: 47px 0 209px 42px;
+}
+
+.link-header {
+    width: 83px;
+    margin-right: 36px;
+    color: #17233D;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: 0.875px;
+    cursor: pointer;
+}
+
+.link-header:hover {
+    color: #6FBF44;
+}
+
+.link-button {
+    width: 124px;
+    height: 51px;
+    border-radius: 6px;
+    border: 1px solid #4CB538;
+    background: #6FBF44;
+    color: white;
+}
+
+.link-button:hover {
+    background: #57A934;
+    border: 1px solid #57A934;
+    cursor: pointer;
+}
+
+.imagem {
+    width: 595px;
+    height: 500px;
+    display: inline-block;
+    margin-left: 121px;
+}
+
+section {
+    display: inline-block;
+    margin-left: 85px;
+}
+
+h1 {
+    width: 582px;
+    color: #161A49;
+    font-size: 62px;
+    font-weight: 700;
+    line-height: 82px;
+    letter-spacing: 0.596px;
+}
+
+p {
+    width: 493px;
+    text-align: justify;
+    margin-top: 47px;
+    margin-bottom: 55px;
+    color: #4B505A;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 33px;
+    letter-spacing: 0.5px;
+}
+
+.learnmore {
+    color: #6FBF44;
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+.learnmore:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+/* --------- Mobile Version --------- */
+
+@media only screen and (max-width: 900px) {
+
+    body {
+        width: 100vw;
+        height: 100vh;
+        margin: 0;
+        padding: 0;
+    }
+
+    header {
+        height: auto;
+        margin: 0;
+    }
+
+    .link-header {
+        display: none;
+    }
+
+    .link-button {
+        width: 91px;
+        height: 31px;
+        float: right;
+        margin: 17px 15px 0 0;
+    }
+
+    .link-button:active {
+        background: #57A934;
+        border: 1px solid #57A934;
+    }
+
+    .imagem {
+        width: 312px;
+        height: 288px;
+        display: block;
+        margin: 0 auto;
+        position: relative;
+        top: 480px;
+    }
+
+    section {
+        display: block;
+        margin: 0 auto;
+        text-align: center;
+        position: relative;
+        bottom: 200px;
+        /* adiciona uma margem superior à seção */
+    }
+
+    h1 {
+        width: 278px;
+        font-size: 30px;
+        line-height: 30px;
+        margin: 0 auto;
+    }
+
+    p {
+        width: 304px;
+        text-align: center;
+        margin: 29px auto 26px;
+    }
+
+    .learnmore {
+        font-size: 18px;
+        font-weight: 500;
+        letter-spacing: 1px;
+    }
+
+    .learnmore:active {
+        color: #4CB538;
+    }
+
+}
