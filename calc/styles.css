@@ -1,0 +1,11 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.calc {
+    width: calc(100vw - 20px);
+    height: calc((50vh + 200px) / 3);
+    background: red;
+}
